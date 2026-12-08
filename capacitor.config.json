@@ -1,0 +1,6 @@
+{
+  "appId": "com.abdulaziz.quran",
+  "appName": "عبد العزيز - القرآن",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
